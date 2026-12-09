@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Profil Digital - Anastasya Putri Setiyawati</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVIGASI -->
+    <nav class="site-navigation">
+        <div class="nav-menu">
+            <a href="index.html" class="nav-link active">Profil</a>
+            <a href="proyek.html" class="nav-link">Proyek</a>
+            <a href="kontak.html" class="nav-link">Kontak</a>
+        </div>
+
+        <button id="btnToggleTema" class="btn-tema" type="button">
+            ☀️ Mode Terang
+        </button>
+    </nav>
+
+    <!-- KARTU PROFIL -->
+    <main class="page-wrapper">
+
+        <article class="profile-card">
+
+            <!-- BAGIAN KIRI -->
+            <header class="card-aside">
+
+                <div class="avatar-box">
+                    <img
+                        src="foto caca.jpeg"
+                        class="avatar-image"
+                        alt="Foto Anastasya Putri Setiyawati"
+                    >
+                </div>
+
+                <h1 class="student-name">
+                    Anastasya Putri Setiyawati
+                </h1>
+
+                <p class="student-role">
+                    Junior Web Developer
+                </p>
+
+                <p class="student-school">
+                    SMKN TAKERAN - X RPL 1
+                </p>
+
+                <button id="btnKontak" class="btn-contact" type="button">
+                    Kirim pesan
+                </button>
+
+            </header>
+
+            <!-- BAGIAN KANAN -->
+            <section class="card-content">
+
+                <div class="bio-section">
+                    <h2 class="section-heading">TENTANG SAYA</h2>
+
+                    <p class="bio-text">
+                        Siswa kelas 10 Rekayasa Perangkat Lunak yang
+                        berfokus mendalami arsitektur Front-End modern,
+                        tata letak CSS Flexbox, serta prinsip
+                        Mobile-First Responsive Design standar industri.
+                    </p>
+                </div>
+
+                <div class="skills-section">
+
+                    <h2 class="section-heading">
+                        KEAHLIAN DAN KOMPETENSI
+                    </h2>
+
+                    <div class="skill-matrix">
+
+                        <button class="skill-badge"
+                            data-title="HTML Semantic"
+                            data-info="Penggunaan tag HTML sesuai fungsi dan maknanya untuk meningkatkan struktur dokumen dan SEO.">
+                            HTML Semantic
+                        </button>
+
+                        <button class="skill-badge"
+                            data-title="CSS Flexbox"
+                            data-info="Modul tata letak CSS untuk mengatur posisi dan perataan elemen secara fleksibel dan responsif.">
+                            CSS Flexbox
+                        </button>
+
+                        <button class="skill-badge"
+                            data-title="Responsive Design"
+                            data-info="Teknik pembuatan website yang dapat menyesuaikan tampilan dengan berbagai ukuran layar.">
+                            Responsive Design
+                        </button>
+
+                        <button class="skill-badge"
+                            data-title="Media Queries"
+                            data-info="Fitur CSS untuk menerapkan style berdasarkan karakteristik perangkat seperti lebar layar.">
+                            Media Queries
+                        </button>
+
+                        <button class="skill-badge"
+                            data-title="Chrome DevTools"
+                            data-info="Alat pengembang bawaan Chrome untuk memeriksa dan memperbaiki HTML, CSS, dan JavaScript.">
+                            Chrome DevTools
+                        </button>
+
+                        <button class="skill-badge"
+                            data-title="Git & GitHub"
+                            data-info="Sistem kontrol versi untuk mengelola perubahan kode program dan kolaborasi tim.">
+                            Git & GitHub (Next)
+                        </button>
+
+                    </div>
+                </div>
+
+            </section>
+
+        </article>
+
+    </main>
+
+    <!-- MODAL KONTAK -->
+    <div id="modalKontak" class="modal-overlay" hidden>
+        <div class="modal-box">
+
+            <h2>Kirim Pesan</h2>
+
+            <p>
+                Silakan hubungi saya melalui email:
+            </p>
+
+            <a href="mailto:achaaaacaaacacaca@gmail.com">
+                achaaaacaaacacaca@gmail.com
+            </a>
+
+            <button id="btnTutupModal" class="btn-tutup" type="button">
+                Tutup
+            </button>
+
+        </div>
+    </div>
+
+    <!-- MODAL KEAHLIAN -->
+    <div id="modalSkill" class="modal-overlay" hidden>
+        <div class="modal-box">
+
+            <h2 id="modalSkillTitle">Detail Keahlian</h2>
+
+            <p id="modalSkillInfo"></p>
+
+            <button id="btnTutupModalSkill"
+                    class="btn-tutup" type="button">
+                Tutup
+            </button>
+
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>
+            &copy; 2026 Anastasya Putri Setiyawati.
+            All rights reserved.
+        </p>
+    </footer>
+
+</body>
+</html>
